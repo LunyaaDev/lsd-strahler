@@ -23,7 +23,7 @@ jobs:
         uses: docker/metadata-action@v5
         with:
           images: |
-            tomatentim/lsd-strahler
+            lunyaadev/lsd-strahler
           tags: |
             type=ref,event=branch
             type=ref,event=pr
